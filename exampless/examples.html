@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"> </script>
+    <title>JavaScript Functions</title>
+</head>
+<body class="bg-gray-100 text-gray-900 p-6 font-sans">
+    <div class="max-w- mx-auto bg-white shadow-lg rounded-x1 p-6 space-y-6">
+        <h1 class="text-3x1 font-bold text-center text-blue-600">
+            JavaScript Programming Lab
+        </h1>
+        <p class="text-center text-sm text-gray-500 font-bold">
+            Student: KC | Date: 08/22/2025
+        </p>
+        
+        <!--Alert-->
+        <section>
+            <h2 class="text-x1 font-semibold mb-2">
+                <div class="flex flex-wrap gap-3">
+                    <button onclick="showWelcome()"class="btn">Welcome</button>  
+                    <button onclick="goodMorning()"class="btn">Good Morning</button>
+                    <button onclick="goodAfternoon()"class="btn">Good Afternoon</button>
+                    <button onclick="goodNight()"class="btn"></button>
+                    <button onclick="specialMessage()"class="btn"></button>
+                </div>
+            </h2>
+        </section>
+        <!--User Info-->
+        <section>
+            <h2 class="text-x1 font-semibold mb-2">User Info</h2>
+            <div class="space-y-2"></div>
+            <!--BUTTON 1-->
+            <button onclick="getName()"class="btn">Get my Name</button>
+            <p id="displayName" class="text-blue-700 font-medium"></p>
+            <!--BUTTON 2-->
+            <button onclick="calculateAge()"class="btn">Calculate Age</button>
+            <p id="ageResult" class="text-red-700 font-medium"></p>
+            <!--BUTTON 3-->
+            <button onclick="getProfile()"class="btn">Get my Profile</button>
+            <p id="profile" class="text-purple-700 font-medium"></p>
+    </div>
+    </section>
+    <!--PERMISSION-->
+    <section>
+        <h2 class="text-x1 font-semibold mb-2">Ask Permission: Yes/No Decisions </h2>
+        <button onclick="askPermission()" class="btn">Ask Permission</button>
+    </section>
+    <!--Reset Text-->
+    <section>
+        <h2 class="text-x1 font-semibold mb-2">Change Text</h2>
+    </section>
+</body>
+<script src="jexamples.js"></script>
+</html>
